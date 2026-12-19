@@ -1,6 +1,102 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "items": [
+    {
+      "date": "2026-12-19",
+      "platform": "網絡",
+      "category": "熱搜",
+      "rank": 1,
+      "title": "翁嘉穗",
+      "metric": "熱搜話題",
+      "metric_kind": "搜尋熱度",
+      "note": "翁嘉穗大仔出赛深蹲举重321.5kg破全英纪录 投行学霸文武双全",
+      "url": "https://global.hk01.com/%E5%8D%B3%E6%97%B6%E5%A8%B1%E4%B9%90/60422633/%E7%BF%81%E5%98%89%E7%A9%97%E5%A4%A7%E4%BB%94%E5%87%BA%E8%B5%9B%E6%B7%B1%E8%B9%B2%E4%B8%BE%E9%87%8D321-5kg%E7%A0%B4%E5%85%A8%E8%8B%B1%E7%BA%AA%E5%BD%95-%E6%8A%95%E8%A1%8C%E5%AD%A6%E9%9C%B8%E6%96%87%E6%AD%A6%E5%8F%8C%E5%85%A8",
+      "source": "Google Trends HK 即時熱搜（自動抓取）"
+    },
+    {
+      "date": "2026-12-19",
+      "platform": "網絡",
+      "category": "熱搜",
+      "rank": 2,
+      "title": "黄仁勋",
+      "metric": "熱搜話題",
+      "metric_kind": "搜尋熱度",
+      "note": "父女联手打响声誉保卫战：黄仁勋女儿现身英伟达GTC大会 宣告“黄氏家族回来了”",
+      "url": "https://emwap.eastmoney.com/a/202612193959703243.html",
+      "source": "Google Trends HK 即時熱搜（自動抓取）"
+    },
+    {
+      "date": "2026-12-19",
+      "platform": "網絡",
+      "category": "熱搜",
+      "rank": 3,
+      "title": "诈骗",
+      "metric": "熱搜話題",
+      "metric_kind": "搜尋熱度",
+      "note": "广东街头看到马戏团表演别围观 诈骗手法曝光“断鸡续命”极残忍",
+      "url": "https://global.hk01.com/%E7%83%AD%E7%88%86%E8%AF%9D%E9%A2%98/60420437/%E5%B9%BF%E4%B8%9C%E8%A1%97%E5%A4%B4%E7%9C%8B%E5%88%B0%E9%A9%AC%E6%88%8F%E5%9B%A2%E8%A1%A8%E6%BC%94%E5%88%AB%E5%9B%B4%E8%A7%82-%E8%AF%88%E9%AA%97%E6%89%8B%E6%B3%95%E6%9B%9D%E5%85%89-%E6%96%AD%E9%B8%A1%E7%BB%AD%E5%91%BD-%E6%9E%81%E6%AE%8B%E5%BF%8D",
+      "source": "Google Trends HK 即時熱搜（自動抓取）"
+    },
+    {
+      "date": "2026-12-19",
+      "platform": "網絡",
+      "category": "熱搜",
+      "rank": 4,
+      "title": "梁傑財",
+      "metric": "熱搜話題",
+      "metric_kind": "搜尋熱度",
+      "note": "Google Trends 香港即時熱搜話題。",
+      "url": "https://trends.google.com/trends/explore?geo=HK&q=%E6%A2%81%E5%82%91%E8%B2%A1",
+      "source": "Google Trends HK 即時熱搜（自動抓取）"
+    },
+    {
+      "date": "2026-12-19",
+      "platform": "網絡",
+      "category": "熱搜",
+      "rank": 5,
+      "title": "廖伟雄",
+      "metric": "熱搜話題",
+      "metric_kind": "搜尋熱度",
+      "note": "廖伟雄69岁生日杨明惊喜到贺 阿灿与爱妻揽实放闪粉碎离婚旧闻",
+      "url": "https://www.stheadline.com/zh-hans/film-drama/3649593/%E5%BB%96%E4%BC%9F%E9%9B%84%E8%B1%AA%E6%90%9E69%E5%B2%81%E7%94%9F%E6%97%A5%E5%AE%B4-%E7%81%BF%E5%AB%82%E6%9D%A8%E6%85%A7%E7%8E%B2%E7%BD%95%E7%8E%B0%E8%BA%AB%E7%83%AD%E6%83%85%E5%A6%82%E7%81%AB%E6%9E%81%E5%85%B7%E7%A6%8F%E7%9B%B8-%E6%9B%BE%E5%9B%A0%E5%A5%B3%E6%98%9F%E3%80%8C%E5%9F%8B%E8%BA%AB%E3%80%8D%E9%97%B9%E7%A6%BB%E5%A9%9A",
+      "source": "Google Trends HK 即時熱搜（自動抓取）"
+    },
+    {
+      "date": "2026-12-19",
+      "platform": "網絡",
+      "category": "熱搜",
+      "rank": 6,
+      "title": "綠景neo",
+      "metric": "熱搜話題",
+      "metric_kind": "搜尋熱度",
+      "note": "建滔27億購綠景NEO或觸礁 綠景：有潛在買家有意收購 (21:55) - 20261218 - 即時地產新聞",
+      "url": "https://finance.mingpao.com/fin/instantp/20261218/1797602234182/%E5%BB%BA%E6%BB%9427%E5%84%84%E8%B3%BC%E7%B6%A0%E6%99%AFneo%E6%88%96%E8%A7%B8%E7%A4%81-%E7%B6%A0%E6%99%AF-%E6%9C%89%E6%BD%9B%E5%9C%A8%E8%B2%B7%E5%AE%B6%E6%9C%89%E6%84%8F%E6%94%B6%E8%B3%BC",
+      "source": "Google Trends HK 即時熱搜（自動抓取）"
+    },
+    {
+      "date": "2026-12-19",
+      "platform": "網絡",
+      "category": "熱搜",
+      "rank": 7,
+      "title": "raptors vs warriors",
+      "metric": "熱搜話題",
+      "metric_kind": "搜尋熱度",
+      "note": "Raptors 115-112 Warriors (Dec 18, 2026) Game Recap",
+      "url": "https://www.espn.com/nba/recap?gameId=401910139",
+      "source": "Google Trends HK 即時熱搜（自動抓取）"
+    },
+    {
+      "date": "2026-12-19",
+      "platform": "網絡",
+      "category": "熱搜",
+      "rank": 8,
+      "title": "洗錢",
+      "metric": "熱搜話題",
+      "metric_kind": "搜尋熱度",
+      "note": "瓦解和勝和洗錢中心新義安收數集團 20人就擒",
+      "url": "https://orientaldaily.on.cc/content/%E8%A6%81%E8%81%9E%E6%B8%AF%E8%81%9E/odn-20261219-1219_00176_023/%E7%93%A6%E8%A7%A3%E5%92%8C%E5%8B%9D%E5%92%8C%E6%B4%97%E9%8C%A2%E4%B8%AD%E5%BF%83%E6%96%B0%E7%BE%A9%E5%AE%89%E6%94%B6%E6%95%B8%E9%9B%86%E5%9C%98--20%E4%BA%BA%E5%B0%B1%E6%93%92",
+      "source": "Google Trends HK 即時熱搜（自動抓取）"
+    },
     {
       "date": "2026-12-18",
       "platform": "網絡",
